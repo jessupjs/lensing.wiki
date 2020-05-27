@@ -3,7 +3,7 @@
 ### 26 May 20
 1. Filter moved to lens in canvas overlay
 
-<img src="https://user-images.githubusercontent.com/36556988/82974579-4c33b280-9fa8-11ea-95e6-6a7ac5a03aa7.png" width=400>
+<img src="https://user-images.githubusercontent.com/36556988/83026485-4b793b80-9ffd-11ea-86c9-396ff2c2e01e.png" width=400>
 
 ### 20 May 20
 1. Filter options added
