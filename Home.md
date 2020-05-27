@@ -1,7 +1,7 @@
 ## Lensing
 
 ### 26 May 20
-1. Filter moved to canvas overlay
+1. Filter moved to lens in canvas overlay
 
 <img src="https://user-images.githubusercontent.com/36556988/82974579-4c33b280-9fa8-11ea-95e6-6a7ac5a03aa7.png" width=400>
 
