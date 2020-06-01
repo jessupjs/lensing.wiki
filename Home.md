@@ -1,7 +1,8 @@
 ## Lensing
 
 ### 31 May 20
-1. Key functionality added
+1. Update readme.md to run app w playground settings
+2. Key functionality added
 <br>a. Major *TODOs* on magnification
 <br>&nbsp; i. Clone Seadragon to improve mag quality - insights @[OpenSeadragonMagnfier](https://github.com/picturae/OpenSeadragonMagnifier/blob/master/src/magnifier.js)
 <br>&nbsp; ii. Fisheye distortion
