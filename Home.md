@@ -1,5 +1,13 @@
 ## Lensing
 
+### 31 May 20
+1. Key functionality added
+<br>a. Major *TODOs* on mag
+<br>&nbsp;&nbsp;i. Clone Seadragon to improve mag quality - insights @ [OpenSeadragonMagnfier](https://github.com/picturae/OpenSeadragonMagnifier/blob/master/src/magnifier.js) plugin by picturae
+<br>&nbsp;&nbsp;ii. Fisheye distortion
+
+
+
 ### 26 May 20
 1. Filter moved to lens in canvas overlay
 
