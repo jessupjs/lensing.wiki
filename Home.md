@@ -2,10 +2,11 @@
 
 ### 31 May 20
 1. Key functionality added
-<br>a. Major *TODOs* on mag
-<br>&nbsp;&nbsp;i. Clone Seadragon to improve mag quality - insights @ [OpenSeadragonMagnfier](https://github.com/picturae/OpenSeadragonMagnifier/blob/master/src/magnifier.js) plugin by picturae
-<br>&nbsp;&nbsp;ii. Fisheye distortion
+<br>a. Major *TODOs* on magnification
+<br>&nbsp; i. Clone Seadragon to improve mag quality - insights @[OpenSeadragonMagnfier](https://github.com/picturae/OpenSeadragonMagnifier/blob/master/src/magnifier.js)
+<br>&nbsp; ii. Fisheye distortion
 
+<img src="https://user-images.githubusercontent.com/36556988/83366507-87096200-a37d-11ea-8ae5-3a087a1cecef.png" width=800>
 
 
 ### 26 May 20
