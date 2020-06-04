@@ -1,5 +1,8 @@
 ## Lensing
 
+### 3 Jun 20
+1. Hi res mag added with hidden "floating" canvas
+
 ### 31 May 20
 1. Update readme.md to run app w playground settings
 2. Key functionality added
