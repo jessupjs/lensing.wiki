@@ -2,6 +2,9 @@
 
 ### 3 Jun 20
 1. Hi res mag added with hidden "floating" canvas
+<br>a. Need to evaluate performance of cloning v. $.Navigator source hack - probably acceptable
+
+<img src="https://user-images.githubusercontent.com/36556988/83712282-63e7e800-a5f3-11ea-89f6-b6fb6f67c68a.png" width=300>
 
 ### 31 May 20
 1. Update readme.md to run app w playground settings
