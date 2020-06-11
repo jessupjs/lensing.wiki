@@ -1,5 +1,15 @@
 ## Lensing
 
+### 10 Jun 20
+
+1. Build of button controls
+2. Adding in filters (some from NIST)
+3. Working toward a fisheye mag
+<br>a. Black space represents distortion area
+<br>b. Build process will disable several other features
+
+<img src="https://user-images.githubusercontent.com/36556988/84343330-dfa6df00-ab75-11ea-9869-4c1217de2a34.png" width="400">
+
 ### 3 Jun 20
 1. Hi res mag added with hidden "floating" canvas
 <br>a. Need to evaluate performance of cloning v. $.Navigator source hack (probs acceptable)
