@@ -1,11 +1,13 @@
 ## Lensing
 
 ### 16 Jun 20
-1. Several optimizations
+1. Several optimizations / reworkins
 2. Fisheye mag added with some res power (at expense of performance)
+<br>a. Old "fisheye" - relabeled as "plateau"
+<br>b. TODO - check for any new zoom/pan bugs after update
 
-<img src="https://user-images.githubusercontent.com/36556988/84841728-229f0180-b011-11ea-9c83-9d0c7de9b38f.png"
-width="500">
+<img src="https://user-images.githubusercontent.com/36556988/84841883-a658ee00-b011-11ea-8c64-bf4196212b5c.png"
+width="600">
 
 
 ### 10 Jun 20
