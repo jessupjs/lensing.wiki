@@ -1,5 +1,13 @@
 ## Lensing
 
+### 16 Jun 20
+1. Several optimizations
+2. Fisheye mag added with some res power (at expense of performance)
+
+<img src="https://user-images.githubusercontent.com/36556988/84841728-229f0180-b011-11ea-9c83-9d0c7de9b38f.png"
+width="500">
+
+
 ### 10 Jun 20
 
 1. Build of button controls
