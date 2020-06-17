@@ -23,6 +23,7 @@
 <br>iii. Room for new approaches to magnification (plateau, jelly-like)
 <br>iv. Url parameters
 <br>v. Measurements
+<br>vi. Performance - battling the big O
 <br>**b. Domain specific**
   
 
