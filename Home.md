@@ -51,7 +51,7 @@
 <li>Performing magnification and distortion that preserves underlying image quality.</li>
 <li>Manipulating pixel values (via filtering), perhaps also w modern CV insights.</li>
 <li>Offering helpful/supporting text and visuals.</li>
-<li>Connecting user exploration with underlying data.</li>
+<li>Connecting user exploration with underlying data and peripheral functionality.</li>
 </ol>
 <br>
 <li>Domain-specific tasks: <em>TBD - need to talk to the users</em></li>
