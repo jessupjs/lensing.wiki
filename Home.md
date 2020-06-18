@@ -7,7 +7,7 @@
 <a href="https://openseadragon.github.io">OpenSeadragon</a> plugin.</li>
 <br>
 <ol type="a">
-<li><em><strong>What is an interactive lens?<em></strong> &ldquo;a lightweight tool to solve a localized visualization problem by temporarily altering a selected part of the visual representation of the data.&rdquo; (C. Tominski, S. Gladisch, U. Kister, R. Dachselt and H. Schumann 2017)</li>
-<li><em>Why?<em> </li>
+<li><em><strong>What is an interactive lens?</strong> a &ldquo;lightweight tool to solve a localized visualization problem by temporarily altering a selected part of the visual representation of the data.&rdquo; (C. Tominski, S. Gladisch, U. Kister, R. Dachselt and H. Schumann 2017)</em></li>
+<li><em><strong>Why use them here?</strong><em> for pathologists, to allow focused exploration of tissue samples and to offer contextual insights through linked data.</li>
 </ol>
 </ol>
