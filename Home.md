@@ -28,12 +28,6 @@
 <li><strong>Initial implementation</strong>: fitting into the toolbar and connecting to the tools of the
 <a href="https://www.cycif.org/software/minerva">Minerva software suite</a>.</li>
 
-<br>
-<ol type="a">
-<li>Check out a <a href="https://www.cycif.org/data/">Minerva story</a>.</li>
-<br>
-<img width="800" src="https://user-images.githubusercontent.com/36556988/84842773-005ab300-b014-11ea-87b3-76c99bc066a4.png">
-</ol>
 
 <br>
 <li><strong>Startup playground</strong>: before fitting into Minerva, the software is being developed as an OpenSeadragon plugin to establish essential features.</li>
