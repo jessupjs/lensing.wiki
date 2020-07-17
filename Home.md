@@ -24,10 +24,6 @@
 </ol>
 </ol>
 
-<br>
-<li><strong>Initial implementation</strong>: fitting into the toolbar and connecting to the tools of the
-<a href="https://www.cycif.org/software/minerva">Minerva software suite</a>.</li>
-
 
 <br>
 <li><strong>Startup playground</strong>: before fitting into Minerva, the software is being developed as an OpenSeadragon plugin to establish essential features.</li>
