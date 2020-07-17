@@ -2,10 +2,10 @@
 
 <ol type="l">
 
-<li><strong>Lensing</strong>: an interactive lens tooling kit for [1] HMS and LSP collab. 
+<li><strong>Lensing</strong>: an interactive lens tooling kit for general use as an 
+<a href="https://openseadragon.github.io">OpenSeadragon</a> plugin and for HMS and LSP collab. 
 <a href="https://www.cycif.org/data/">CyCIF</a> and 
-<a href="https://vcg.seas.harvard.edu/publications/facetto">Facetto</a>, and [2] (maybe) general use as an 
-<a href="https://openseadragon.github.io">OpenSeadragon</a> plugin.</li>
+<a href="https://vcg.seas.harvard.edu/publications/facetto">Facetto</a>
 <br>
 
 <ol type="a">
