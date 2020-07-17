@@ -3,7 +3,7 @@
 <ol type="l">
 
 <li><strong>Lensing</strong>: an interactive lens tooling kit for general use as an 
-<a href="https://openseadragon.github.io">OpenSeadragon</a> plugin.
+<a href="https://openseadragon.github.io">OpenSeadragon</a> plugin, and possible later use within <a href="https://www.cycif.org/">Minerva</a>.
 <br>
 
 <ol type="a">
