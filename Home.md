@@ -3,7 +3,7 @@
 <ol type="l">
 
 <li><strong>Lensing</strong>: an interactive lens tooling kit for general use as an 
-<a href="https://openseadragon.github.io">OpenSeadragon</a> plugin, and possible later use within <a href="https://www.cycif.org/">Minerva</a>.
+<a href="https://openseadragon.github.io">OpenSeadragon</a> plugin, and possible later use within other specialized applications.
 <br>
 
 <ol type="a">
@@ -24,7 +24,7 @@
 
 
 <br>
-<li><strong>Startup playground</strong>: before fitting into Minerva, the software is being developed as an OpenSeadragon plugin to establish essential features.</li>
+<li><strong>Startup playground</strong>: The NPM package is being developed as an OpenSeadragon plugin to establish essential features.</li>
 
 <br>
 <ol type="a">
